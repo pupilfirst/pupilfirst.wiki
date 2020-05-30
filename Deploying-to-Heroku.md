@@ -85,7 +85,16 @@ The following process is overly simplified, but is what you'll broadly need to d
 
 ## Sending emails with Postmark
 
-To set up Pupilfirst to send transactional emails, you'll need to [set up a Postmark account](https://postmarkapp.com/manual), and add its configuration to Heroku. Refer `POSTMARK_*` keys in `example.env`.
+To set up Pupilfirst to send transactional emails, you'll need to [create a Postmark account](https://postmarkapp.com/manual), and add the `POSTMARK_API_TOKEN` environment variable with your account's API token.
+
+### Setting up the _bounce_ and _spam complaint_ webhook
+
+You can configure Pupilfirst to block sending of emails to user addresses that are hard-bouncing, or where the users have complained that messages are spam. To do so, create a webhook once you've gotten outbound mails working.
+
+1. You can create webhooks by logging into your Postmark account, and heading to _Servers > Your Server > Your Message Stream > Webhooks > Add Webhook_.
+2. The webhook should be pointed to: `https://your.school.domain/users/email_bounce`.
+3. The _Bounce_ and _Spam Complaint_ options should be the events that are selected - there is no need to include the message content.
+4. Add some _Basic auth credentials_, and use those values to configure the `POSTMARK_HOOK_ID` and `POSTMARK_HOOK_SECRET` environment variables on Heroku.
 
 ## Performance monitoring with Skylight
 
