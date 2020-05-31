@@ -111,5 +111,5 @@ To enable performance monitoring with [Skylight](https://www.skylight.io/), sign
 If you're encountering crashes or errors, the first thing you should do is check the server logs. You can watch the Rails `production.log` file on Heroku by using the `logs` command:
 
 ```console
-alice@laptop:~$ heroku logs -t --app my-app-name
+alice@laptop:~$ heroku logs --tail
 ```
