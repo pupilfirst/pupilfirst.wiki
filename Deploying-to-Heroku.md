@@ -4,7 +4,7 @@
 2. Pupilfirst is continuously updated (sometimes with multiple daily releases), and while we'll do everything we can to keep the upgrade process as simple as possible, it is inevitable that you'll encounter complex upgrade requirements. We recommend proceeding with a production deployment only if you are a developer, or have access to a dedicated development team.
 3. At a few points in this guide, we'll direct you to third-party documentation of services that Pupilfirst consumes. You'll need to follow their documentation to set them up.
 4. Consider deploying to your own server only after you've cloned the repository to your own system and have finished setting it up for development using instructions in [the main README file](https://github.com/SVdotCO/pupilfirst/blob/master/README.md). This will ensure that you're familiar with the platform's requirements and how things should look and feel when using a self-hosted version of Pupilfirst.
-5. Do you think this guide could be improved? Pull-requests are welcome!
+5. Do you think this guide could be improved? Please post an issue on this repo with your suggestions, and use the `documentation` label.
 
 ## Why Heroku?
 
@@ -31,19 +31,19 @@ The next section will require you to [configure your Heroku app](https://devcent
 
 ### Set up the database
 
-Set up the database using the schema, and seed a few basic entries into the database:
+Set up the database using the schema, and seed a few basic entries into the database. We'll use the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli) to execute the Rails tasks on the production environment.
 
-```
-$ heroku run rails db:schema:load
-$ heroku run rails db:seed
+```console
+alice@laptop:~$ heroku run rails db:schema:load
+alice@laptop:~$ heroku run rails db:seed
 ```
 
 ### Add the domain for the Heroku app.
 
 We'll start a Rails console on Heroku and use it to add the FQDN for the new Heroku app to the list that is accepted by the web application.
 
-```
-$ heroku run console
+```console
+alice@laptop:~$ heroku run console
 ```
 
 Once the console is ready, insert the FQDN for your app into the default school's `domains` table:
@@ -67,8 +67,8 @@ You **should** discard this user, later, via the school administration interface
 
 Finally, start the web and worker dynos on Heroku.
 
-```
-$ heroku ps:scale web=1 worker=1
+```console
+alice@laptop:~$ heroku ps:scale web=1 worker=1
 ```
 
 Now, if you visit the web address for your Heroku app, you should see the homepage for your school. You should also be able to sign in as `admin@example.com` to start working on your school.
@@ -105,3 +105,11 @@ To enable performance monitoring with [Skylight](https://www.skylight.io/), sign
 ## Signing in with OAuth
 
 **TODO:** Write documentation for setting up this optional feature.
+
+## Troubleshooting
+
+If you're encountering crashes or errors, the first thing you should do is check the server logs. You can watch the Rails `production.log` file on Heroku by using the `logs` command:
+
+```console
+alice@laptop:~$ heroku logs -t --app my-app-name
+```
