@@ -4,7 +4,7 @@
 2. Pupilfirst is continuously updated (sometimes with multiple daily releases), and while we'll do everything we can to keep the upgrade process as simple as possible, it is inevitable that you'll encounter complex upgrade requirements. We recommend proceeding with a production deployment only if you are a developer, or have access to a dedicated development team.
 3. At a few points in this guide, we'll direct you to third-party documentation of services that Pupilfirst consumes. You'll need to follow their documentation to set them up.
 4. Consider deploying to your own server only after you've cloned the repository to your own system and have finished setting it up for development using instructions in [the main README file](https://github.com/SVdotCO/pupilfirst/blob/master/README.md). This will ensure that you're familiar with the platform's requirements and how things should look and feel when using a self-hosted version of Pupilfirst.
-5. Do you think this guide could be improved? Please post an issue on this repo with your suggestions, and use the `documentation` label.
+5. Do you think this guide could be improved? Please post an issue on this repo with your suggestions.
 
 ## Why Heroku?
 
