@@ -52,6 +52,8 @@ Once the console is ready, insert the FQDN for your app into the default school'
 School.first.domains.create!(fqdn: 'my-app-name.herokuapp.com', primary: true)
 ```
 
+You can use this same process to add a custom domain. Make sure that only one domain is set to `primary: true`. This primary domain will be used to generate URLs in emails and such.
+
 ### Set up a user to sign in with
 
 At this point, the database should have a single user in it: `admin@example.com`. You should set a password for this user and use it to gain access to the platform.
