@@ -106,7 +106,10 @@ To enable performance monitoring with [Skylight](https://www.skylight.io/), sign
 
 ## Signing in with OAuth
 
-**TODO:** Write documentation for setting up this optional feature.
+> **Warning:** These instructions, for signing in with OAuth, are _rough_. This feature will need to be made configurable before its documentation can be expanded / re-written.
+
+1. Create OAuth apps for Google, Github, and Facebook, setting the redirect URI for each of these apps to `https://your.school.domain/users/auth/SERVICE/callback`, where service is one of `github`, `facebook`, or `google_oauth2`.
+2. Set the `SSO_DOMAIN` environment variable to your fully qualified domain name (`your.school.domain`, for example).
 
 ## Troubleshooting
 
