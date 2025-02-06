@@ -18,8 +18,10 @@
 
 ## Technical Skills and Relevant Experience
 
-- List of programming languages and technologies you're proficient in
-- Description of relevant projects or contributions to open-source
+- **Relevant Programming Languages & Tools**: List languages, frameworks, and tools you'll use in this project.
+- **Prior Experience with Similar Projects**: Have you worked on something similar before? Mention it.
+- **Open-Source Contributions**: Provide links to past open-source work (if applicable).
+
 
 ## Implementation Timeline and Milestones
 
@@ -28,13 +30,18 @@
 
 ## Summary About Me
 
-- Brief introduction
-- Your motivation for applying and what you aim to bring to the project
+- **Brief Introduction**: A few lines about your background.
+- **Motivation for Applying**: Why do you want to work on this project?
+- **Future Goals**: How does this project fit into your long-term career plans?
+- **Why Pupilfirst?**: Why do you want to contribute to this organization?
+
 
 ## Availability and Commitment
 
-- Number of hours per week you can dedicate
-- Any other engagements during the project period (exams, classes, holidays, other jobs, weddings, etc.)
+- **Time Commitment**: How many hours per week can you dedicate?
+- **Other Engagements**: Exams, classes, vacations, or any conflicts during the project.
+- **Contingency Plan**: If unexpected delays occur, how will you handle them?
+
 
 ## Contribution to Pupilfirst Repo (if applicable)
 
